@@ -6,7 +6,7 @@ RxJS 是真的好用，它可以帮助我们更好地编辑/订阅数据流。�
 
 如果你还不知道 Observable 是什么的话，建议先读读我的另一篇文章：[Understanding, creating and subscribing to observables in Angular](https://medium.com/@luukgruijs/understanding-creating-and-subscribing-to-observables-in-angular-426dbf0b04a3)。如果你觉得你明白 Observable 是什么意思，那行咱们继续！
 
-![](assets/1_Aovk5ccg_BORDRKkVL9h0A.jpeg)
+![](https://github.com/m8524769/RxJS-Article-Translation/raw/master/Understanding-rxjs-Subjects/assets/1_Aovk5ccg_BORDRKkVL9h0A.jpeg)
 
 > 摄影：[Anvesh Uppunuthula](https://unsplash.com/photos/GlT_pCXNU4o?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText)，来自 [Unsplash](https://unsplash.com/search/photos/stream?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText)
 
