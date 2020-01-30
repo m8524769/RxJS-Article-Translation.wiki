@@ -1,5 +1,3 @@
-# [译] 认识 rxjs 中的 Subject
-
 > 原文链接：[Understanding rxjs Subjects](https://medium.com/@luukgruijs/understanding-rxjs-subjects-339428a1815b)<br/>
 > 原文作者：[Luuk Gruijs](https://medium.com/@luukgruijs)；发表于2018年4月17日<br/>
 > 译者：[yk](https://github.com/m8524769)；如需转载，请注明[出处](https://github.com/m8524769/RxJS-Article-Translation)，谢谢合作！
